@@ -65,8 +65,11 @@
   configured per page (`configureEditorStore`) and keeps a separate
   localStorage key per mode (`ecm:v1:project` vs `ecm:v1:story-project`);
   `normalizeForMode` forces story on/off, dark theme and a story platform.
-  Entry point is the "Texting Story (beta)" card under the pre-made scripts
-  on `/editor`; `/texting-story-maker` + `/chat-story-video-maker` link to it.
+  **Currently hidden (Dec 2026):** entry points removed, page still live by
+  direct URL. To re-enable, restore the "Texting Story (beta)" card in
+  `ScriptPanel.tsx` (under the pre-made scripts, `!isStory`) and point back to
+  `/story-editor`: the `index.astro` "Chat stories & memes" tour link and the
+  `ctaHref` of `/texting-story-maker` + `/chat-story-video-maker` (now `/editor`).
 - Per-message voice tone (story mode only): `TextMessage.tone`, set from the
   🎭 button in a bubble's hover strip (`src/components/chat/ToneControl.tsx`)
   or a `Tone: sad` script line. Kokoro has no emotion control, so a tone is

@@ -242,23 +242,6 @@ export const ScriptPanel: React.FC = () => {
             </button>
           ))}
         </div>
-
-        {!isStory && (
-          <a
-            href="/story-editor"
-            className="flex items-center gap-3 rounded-xl border border-[#60EFFF]/30 bg-[#60EFFF]/5 px-3 py-2.5 transition-colors hover:bg-[#60EFFF]/10"
-          >
-            <span className="text-xl leading-none">🎬</span>
-            <span className="min-w-0 flex-1">
-              <span className="flex items-center gap-1.5 text-sm font-semibold text-white">
-                Texting Story
-                <span className="rounded-full bg-[#60EFFF]/15 px-1.5 py-px text-[10px] font-bold uppercase tracking-wide text-[#60EFFF]">beta</span>
-              </span>
-              <span className="block text-xs text-white/45">Bubbles over a video background, free AI voiceover with tones</span>
-            </span>
-            <span className="text-white/40">→</span>
-          </a>
-        )}
       </div>
 
       {warnings.length > 0 && (
